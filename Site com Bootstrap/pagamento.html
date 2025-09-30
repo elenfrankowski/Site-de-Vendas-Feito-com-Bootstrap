@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Site Clickshop</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body style="background-color: rgb(235, 176, 99);">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(255, 123, 0);">
+    <a class="navbar-brand" href="#">Clickshop</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#conteudoNavbarSuportado" aria-controls="conteudoNavbarSuportado" aria-expanded="false" aria-label="Alterna navegação">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="conteudoNavbarSuportado">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="prototipo.html">Início <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="conta_carrinho.html">Carrinho</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="conta.html">Conta</a>
+        </li>
+      </ul>
+      <form class="form-inline my-2 my-lg-0">
+        <input class="form-control mr-sm-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar">
+        <button class="btn btn-warning my-2 my-sm-0 text-dark" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+
+  <main class="flex-fill">
+    <div class="container">
+        <h1 style="color: red;"><u>Selecione a Forma de Pagamento</u></h1>
+        <hr>
+        <h3 class="mb-4">
+            Selecione o endereço de entregaa forma de pagamento e clique em <b>Continuar</b> para <b>concluir o pedido</b>.
+        </h3>
+        <div style="background-color: white;">
+        <div class="d-flex justify-content-between flex-wrap border rounded-top pt-4 px-3">
+            <div class="mb-4 mx-2">
+                <input type="radio" class="btn-check" name="pagamento" autocomplete="off" id="pag1">
+                <label class="btn btn-outline-danger p-4 h-100 w-100" for="pag1">
+                    <h3>
+                        <b class="text-dark">Cartão de Crédito</b><br>
+                        <hr>
+                        <form action="">
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtNome" class="form-control" placeholder=" " autofocus>
+                                <label for="txtNome" class="text-black-50">Nome Impresso no Cartão</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtNumero" class="form-control" placeholder=" " autofocus>
+                                <label for="txtNumero" class="text-black-50">Número do Cartão</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtValidade" class="form-control" placeholder=" " autofocus>
+                                <label for="txtValidade" class="text-black-50">Validade (mm/aa)</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtCodigo" class="form-control" placeholder=" " autofocus>
+                                <label for="txtCodigo" class="text-black-50">Código de Segurança</label>
+                            </div>
+                        </form>
+                    </h3>
+                </label>
+            </div>
+            <div class="mb-4 mx-2">
+                <input type="radio" class="btn-check" name="pagamento" autocomplete="off" id="pag2">
+                <label class="btn btn-outline-danger p-4 h-100 w-100" for="pag2">
+                    <h3>
+                        <b class="text-dark">Cartão de Débito</b><br>
+                        <hr>
+                        <form action="">
+                          <div class="form-floating mb-3">
+                                <input type="text" id="txtNome" class="form-control" placeholder=" " autofocus>
+                                <label for="txtNome" class="text-black-50">Nome Impresso no Cartão</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtNumero" class="form-control" placeholder=" " autofocus>
+                                <label for="txtNumero" class="text-black-50">Número do Cartão</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtValidade" class="form-control" placeholder=" " autofocus>
+                                <label for="txtValidade" class="text-black-50">Validade (mm/aa)</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="text" id="txtCodigo" class="form-control" placeholder=" " autofocus>
+                                <label for="txtCodigo" class="text-black-50">Código de Segurança</label>
+                            </div>
+                        </form>
+                    </h3>
+                </label>
+            </div>
+        </div>
+        <div class="d-flex justify-content-end p-3">
+            <a href="fechar_compra_endereco.html" class="btn btn-outline-success btn-lg">Voltar ao Endereço</a><br>
+            <a href="pedido_finalizado.html" class="btn btn-danger btn-lg">Finalizar</a>
+        </div>
+        </div>
+    </div>
+  </main>
+
+  <footer class="container-fluid text-center">
+    <br><br><br>
+    <p>©2025 Todos os direitos reservados Clickshop</p>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Site Clickshop</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body style="background-color: rgb(235, 176, 99);">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(255, 123, 0);">
+    <a class="navbar-brand" href="#">Clickshop</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#conteudoNavbarSuportado" aria-controls="conteudoNavbarSuportado" aria-expanded="false" aria-label="Alterna navegação">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="conteudoNavbarSuportado">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="prototipo.html">Início <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="conta_carrinho.html">Carrinho</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="conta.html">Conta</a>
+        </li>
+      </ul>
+      <form class="form-inline my-2 my-lg-0">
+        <input class="form-control mr-sm-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar">
+        <button class="btn btn-warning my-2 my-sm-0 text-dark" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+
+  <main class="flex-fill">
+    <div class="container">
+        <h1 style="color: red;"><u>Selecione o Endereço de Entrega</u></h1>
+        <hr>
+        <h3 class="mb-4">
+            Selecione o endereço de entrega e clique em <b>Continuar</b> para prosseguir para a <b>seleção de forma de pagamento</b>.
+        </h3>
+        <div style="background-color: white;">
+        <div class="d-flex justify-content-around flex-wrap border rounded-top pt-4 px-3">
+            <div class="mb-4 mx-2">
+                <input type="radio" class="btn-check" name="endereco" autocomplete="off" id="end1">
+                <label class="btn btn-outline-danger p-4 h-100 w-100" for="end1">
+                    <h3>
+                        <b class="text-dark">Minha Casa</b><br>
+                        <hr>
+                        <b>Alice Silva</b><br>
+                        Rua da Fantasia, 123<br>
+                        Bairro do Sonho/SC<br>
+                        CEP 99999-999
+                    </h3>
+                </label>
+            </div>
+            <div class="mb-4 mx-2">
+                <input type="radio" class="btn-check" name="endereco" autocomplete="off" id="end2">
+                <label class="btn btn-outline-danger p-4 h-100 w-100" for="end2">
+                    <h3>
+                        <b class="text-dark">Meu Trabalho</b><br>
+                        <hr>
+                        <b>Inovar Soluções</b><br>
+                        Rua da Imaginação, 1000<br>
+                        Bairro das Ideias/SC<br>
+                        CEP 00000-000
+                    </h3>
+                    <hr>
+                </label>
+            </div>
+        </div>
+        <div class="d-flex justify-content-end p-3">
+            <a href="fechar_compra.html" class="btn btn-outline-success btn-lg">Voltar aos Itens</a><br>
+            <a href="pagamento.html" class="btn btn-danger btn-lg">Continuar</a>
+        </div>
+        </div>
+    </div>
+  </main>
+  
+  <footer class="container-fluid text-center">
+    <br><br><br>
+    <p>©2025 Todos os direitos reservados Clickshop</p>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+</body>
+</html>
